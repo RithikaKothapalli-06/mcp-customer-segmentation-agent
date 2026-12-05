@@ -40,9 +40,9 @@ The objective was to make this process more accessible through natural-language 
 
 ## System Architecture
 
-The following diagram presents a high-level reconstruction of the solution architecture.
-
-See [System Architecture](diagrams/system-architecture.md).
+- [System Architecture](diagrams/system-architecture.md)
+- [MCP Integration and Controlled Tool Access](diagrams/mcp-integration.md)
+- [Conversational Audience Segmentation Workflow](diagrams/segmentation-workflow.md)
 
 ## Conversational Audience Definition
 
